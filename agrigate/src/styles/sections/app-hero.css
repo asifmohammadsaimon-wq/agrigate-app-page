@@ -1,0 +1,108 @@
+.app-hero {
+  padding: 120px 20px 166px;
+  text-align: center;
+}
+
+.app-hero h1 {
+  margin: 0;
+  color: var(--green);
+  font-size: 79px;
+  font-weight: 600;
+  letter-spacing: -3px;
+  line-height: 87px;
+}
+
+.app-hero h1 sup {
+  position: relative;
+  top: -0.58em;
+  margin-left: 2px;
+  font-size: 0.42em;
+  letter-spacing: 0;
+}
+
+.app-tagline {
+  max-width: 880px;
+  margin: 30px auto 0;
+  font-size: 44px;
+  font-weight: 400;
+  letter-spacing: -1px;
+  line-height: 68px;
+}
+
+.app-tagline strong {
+  font-weight: 700;
+}
+
+.store-badges {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(622px, calc(100vw - 40px));
+  height: 202px;
+  margin: 63px auto 0;
+  padding: 0 25px;
+}
+
+.store-badges::before {
+  content: "";
+  position: absolute;
+  top: 78px;
+  right: 0;
+  left: 0;
+  height: 50px;
+  border-radius: 25px;
+  background: #efefef;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.store-badges a {
+  position: relative;
+  z-index: 1;
+  display: block;
+  height: 51px;
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.86);
+  transition:
+    opacity 0.2s ease,
+    transform 0.25s ease;
+}
+
+.store-badges a img {
+  display: block;
+  width: 183px;
+  height: 51px;
+}
+
+.store-sphere-trigger {
+  position: absolute;
+  z-index: 2;
+  top: 43px;
+  left: 50%;
+  display: grid;
+  width: 116px;
+  height: 116px;
+  cursor: pointer;
+  place-items: center;
+  transform: translateX(-50%);
+}
+
+.store-sphere {
+  display: block;
+  width: 116px;
+  height: 116px;
+  transition: transform 0.25s ease;
+}
+
+.store-badges:has(.store-sphere-trigger:hover) a,
+.store-badges:focus-within a {
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1);
+}
+
+.store-badges:has(.store-sphere-trigger:hover) .store-sphere,
+.store-badges:focus-within .store-sphere {
+  transform: scale(1.04);
+}

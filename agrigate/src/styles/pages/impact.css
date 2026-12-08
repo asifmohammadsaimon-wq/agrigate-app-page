@@ -1,0 +1,466 @@
+.impact-page {
+  overflow: hidden;
+  background: #f8fbf3;
+  color: #3a7d32;
+}
+.impact-container {
+  width: min(100% - 64px, 1246px);
+  margin: 0 auto;
+}
+
+/* ---- stats ---- */
+.impact-stats-section {
+  padding: 81px 0 0;
+}
+.impact-stats {
+  position: relative;
+  container-type: inline-size;
+  aspect-ratio: 828 / 1060;
+  clip-path: inset(-60px 0 -60px -60px);
+}
+.stat-card {
+  position: absolute;
+  z-index: 1;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3.6cqw;
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(251, 253, 247, 0.45) 100%
+  );
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  backdrop-filter: blur(14px) saturate(120%);
+  box-shadow:inset 0 2px 6px rgba(255, 255, 255, 0.95),inset 0 -2px 8px rgba(60, 96, 52, 0.04),0 1.3cqw 3.4cqw rgba(60, 96, 52, 0.1),
+    0 0.2cqw 0.7cqw rgba(60, 96, 52, 0.05);
+  color: #3a7d32;
+  text-align: center;
+  transition:transform 220ms ease,box-shadow 220ms ease,background 220ms ease;  
+}
+.stat-card:hover {
+  transform: translateY(-0.6cqw);
+  background: linear-gradient(145deg,rgba(255, 255, 255, 0.82) 0%,rgba(251, 253, 247, 0.56)100% );
+  box-shadow:inset 0 2px 6px rgba(255, 255, 255, 1),
+    inset 0 -2px 8px rgba(60, 96, 52, 0.05),
+    0 1.8cqw 4cqw rgba(60, 96, 52, 0.15),
+    0 0.3cqw 0.8cqw rgba(60, 96, 52, 0.06);
+    
+}
+.stat-value {
+  margin: 0;
+  font-size: 7.25cqw;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.stat-label {
+  margin: 0;
+  font-size: 3.15cqw;
+  font-weight: 300;
+  line-height: 1.52;
+}
+.stat-pin {
+  width: 11cqw;
+  height: 11cqw;
+  margin-bottom: 0.8cqw;
+}
+.stat-districts .stat-label,
+.stat-employees .stat-label,
+.stat-farmers .stat-label {
+  margin-top: 1.4cqw;
+}
+.stat-districts {
+  justify-content: flex-start;
+  padding-top: 1.9cqw;
+}
+.stat-fish .stat-label {
+  margin-top: 1.9cqw;
+  line-height: 1.27;
+}
+.stat-row {
+  flex-direction: row;
+  justify-content: flex-start;
+  text-align: left;
+}
+.stat-branches {
+  padding-left: 5.8cqw;
+  gap: 3.3cqw;
+}
+.stat-chickens {
+  padding-left: 2.8cqw;
+  gap: 1.7cqw;
+}
+.stat-branches .stat-label,
+.stat-chickens .stat-label {
+  line-height: 1.5;
+}
+.stat-chicken-icon,
+.stat-fish-big,
+.stat-fish-faint {
+  position: absolute;
+  margin: 0;
+  pointer-events: none;
+}
+.stat-chicken-icon {
+  z-index: 2;
+}
+.stat-fish-faint {
+  z-index: 0;
+  opacity: 0.38;
+  transform: scaleX(-1);
+}
+.stat-chicken-icon img,
+.stat-fish-big img,
+.stat-fish-faint img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.stat-person {
+  position: absolute;
+  z-index: 2;
+  margin: 0;
+}
+.stat-person-disc {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #bfdd70;
+}
+.stat-person-photo {
+  object-fit: cover;
+  object-position: 50% 0;
+}
+.stat-person-clip {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 0 0 50% 50% / 0 0 41.3% 41.3%;
+}
+.stat-person--fish .stat-person-clip {
+  border-radius: 0 0 50% 50% / 0 0 42.5% 42.5%;
+}
+
+.stat-districts {
+  top: 0%;
+  left: 0%;
+  width: 27.295%;
+  height: 25.472%;
+}
+.stat-branches {
+  top: 0%;
+  left: 30.797%;
+  width: 77.295%;
+  height: 10.755%;
+}
+.stat-farmers {
+  top: 19.528%;
+  left: 30.797%;
+  width: 27.174%;
+  height: 25.849%;
+}
+.stat-employees {
+  top: 29.717%;
+  left: 0%;
+  width: 27.295%;
+  height: 22.075%;
+}
+.stat-birds {
+  top: 56.604%;
+  left: 0%;
+  width: 39.01%;
+  height: 11.509%;
+}
+.stat-chickens {
+  top: 54.245%;
+  left: 47.947%;
+  width: 52.053%;
+  height: 14.528%;
+}
+.stat-fish {
+  top: 74.245%;
+  left: 36.957%;
+  width: 46.498%;
+  height: 21.415%;
+}
+.stat-chicken-icon {
+  top: 57.925%;
+  left: 35.87%;
+  width: 12.198%;
+}
+.stat-fish-big {
+  top: 84.245%;
+  left: 85.749%;
+  width: 18.116%;
+}
+.stat-fish-faint {
+  top: 75%;
+  left: 79%;
+  width: 13.043%;
+}
+.stat-person--farmer {
+  top: 13.208%;
+  left: 59.42%;
+  width: 40.217%;
+  height: 38.019%;
+}
+.stat-person--fish {
+  top: 67.17%;
+  left: 0.604%;
+  width: 34.179%;
+  height: 31.415%;
+}
+
+/* ---- map ---- */
+.impact-map-section {
+  padding: 130px 0 0;
+}
+.impact-map-heading {
+  padding-left: 5.1%;
+}
+.impact-map-heading h2,
+.field-stories-head h2 {
+  margin: 0;
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+.impact-map-heading h2 {
+  color: #367c38;
+}
+.impact-map-heading p {
+  max-width: 1170px;
+  margin: 20px 0 0;
+  color: #5b685d;
+  font-size: clamp(16px, 1.55vw, 22px);
+  font-weight: 300;
+  line-height: 1.6;
+}
+.impact-map {
+  position: relative;
+  width: 85.7%;
+  margin: 18px 0 0 7.85%;
+}
+.impact-map-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.impact-pin {
+  position: absolute;
+  width: 3.3%;
+  aspect-ratio: 24 / 34;
+  transform: translate(-50%, -100%);
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.22));
+}
+.impact-pin svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.impact-pin--head {
+  width: 4.2%;
+  z-index: 1;
+}
+.impact-legend {
+  position: absolute;
+  bottom: 1%;
+  left: -2%;
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: #1f3a26;
+  font-size: clamp(10px, 1vw, 13px);
+  font-weight: 500;
+}
+.impact-legend li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.impact-map-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: max-content;
+  margin: 56px auto 0;
+  padding: 10px 20px 10px 14px;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 6px 16px rgba(33, 77, 33, 0.12);
+  color: #4a584c;
+  font-size: 16px;
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+.impact-map-link svg {
+  color: #7b857c;
+}
+.impact-map-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 20px rgba(33, 77, 33, 0.18);
+}
+
+/* ---- stories ---- */
+.field-stories {
+  padding: 110px 0 74px;
+}
+.field-stories-head {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #c8cdc4;
+}
+.field-stories-head h2 {
+  color: #232323;
+}
+.field-stories-list {
+  display: flex;
+  gap: 2.4%;
+  margin: 24px 0 0;
+  padding: 4px 4px 22px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: #bfdd70 transparent;
+}
+.field-story {
+  flex: 0 0 41.8%;
+  scroll-snap-align: start;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(41, 83, 41, 0.12);
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+.field-story:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(35, 80, 35, 0.18);
+}
+.field-story a,
+.field-story img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---- mobile ---- */
+@media (max-width: 760px) {
+  .impact-container {
+    width: min(100% - 36px, 560px);
+  }
+  .impact-stats-section {
+    padding-top: 40px;
+  }
+  .impact-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    aspect-ratio: auto;
+    container-type: normal;
+    clip-path: none;
+  }
+  .stat-card,
+  .stat-person {
+    position: relative;
+    inset: auto;
+    width: auto;
+    height: auto;
+  }
+  .stat-card {
+    min-height: 150px;
+    padding: 22px 14px;
+    border-radius: 22px;
+    box-shadow:inset 0 2px 6px rgba(255, 255, 255, 0.95),inset 0 -2px 8px rgba(60, 96, 52, 0.04),0 10px 26px rgba(60, 96, 52, 0.1),0 2px 6px rgba(60, 96, 52, 0.05);  
+  }
+  .stat-value {
+    font-size: 38px;
+  }
+  .stat-label {
+    margin-top: 8px;
+    font-size: 16px;
+  }
+  .stat-pin {
+    width: 52px;
+    height: 52px;
+  }
+  .stat-districts {
+    padding-top: 22px;
+  }
+  .stat-row,
+  .stat-branches,
+  .stat-chickens {
+    grid-column: 1 / -1;
+    flex-direction: column;
+    justify-content: center;
+    padding: 22px 14px;
+    gap: 0;
+    text-align: center;
+  }
+  .stat-birds,
+  .stat-fish {grid-column: 1 / -1;}
+  .stat-person {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: min(280px, 80%);
+    aspect-ratio: 333 / 403;
+  }
+  .stat-person--fish {
+    aspect-ratio: 283 / 333;
+  }
+  .stat-chicken-icon,
+  .stat-fish-big,
+  .stat-fish-faint {
+    display: none;
+  }
+  .impact-map-section {
+    padding-top: 72px;
+  }
+  .impact-map-heading {
+    padding-left: 0;
+  }
+  .impact-map {
+    width: 100%;
+    margin-left: 0;
+  }
+  .impact-legend {
+    position: static;
+    margin: 14px 0 0;
+  }
+  .impact-map-link {
+    margin-top: 28px;
+  }
+  .field-stories {
+    padding-top: 64px;
+  }
+  .field-story {
+    flex-basis: 82%;
+  }
+  .field-stories-list {
+    gap: 14px;
+  }
+}
+.impact-legend-pin {
+  display: block;
+  width: clamp(14px, 1.9vw, 26px);
+}
+.impact-legend-pin svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}

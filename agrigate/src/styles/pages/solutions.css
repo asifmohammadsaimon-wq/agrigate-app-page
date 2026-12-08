@@ -1,0 +1,31 @@
+.solutions-page {
+  background: var(--page-tint);
+  color: var(--forest);
+}
+.solutions-content {
+  display: grid;
+  gap: 28px;
+  width: min(100% - 48px, 960px);
+  margin: 0 auto;
+  padding: 72px 0 96px;
+}
+.solutions-card {
+  scroll-margin-top: 24px;
+  padding: 32px 36px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 10px 25px rgba(41, 83, 41, 0.1);
+}
+.solutions-card h2 {
+  margin: 0 0 10px;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.solutions-card p {
+  margin: 0;
+  color: #4e6a55;
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 300;
+}

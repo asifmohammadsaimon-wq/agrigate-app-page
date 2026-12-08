@@ -1,0 +1,97 @@
+.download-cta {
+  position: relative;
+  height: 384px;
+  background: #fff url("/images/cta/background.png?v=3") center bottom / cover no-repeat;
+}
+
+.cta-copy {
+  position: relative;
+  z-index: 2;
+  width: min(1250px, calc(100% - 96px));
+  margin: 0 auto;
+  padding-top: 72px;
+}
+
+.cta-copy h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 60px;
+}
+
+.download-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 228px;
+  height: 50px;
+  margin-top: 39px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  background: rgba(80, 110, 45, 0.45);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.cta-download {
+  position: relative;
+  display: inline-block;
+}
+
+.cta-download-options {
+  position: absolute;
+  z-index: 4;
+  top: calc(100% + 12px);
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 342px;
+  height: 72px;
+  gap: 4px;
+  padding: 0 8px;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -8px) scale(0.96);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.cta-download:hover .cta-download-options,
+.cta-download:focus-within .cta-download-options {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, 0) scale(1);
+}
+
+.cta-download-options a {
+  display: block;
+}
+
+.cta-download-options a img {
+  display: block;
+  width: 128px;
+  height: auto;
+}
+
+.cta-download-sphere {
+  width: 68px;
+  height: 68px;
+  margin: 0 -1px;
+}
+
+.cta-phones {
+  position: absolute;
+  z-index: 1;
+  right: 112px;
+  bottom: 0;
+  width: 662px;
+  height: auto;
+}

@@ -1,0 +1,27 @@
+.brand-video-section {
+  padding: 0 0 159px;
+  background: #fff;
+}
+
+.brand-video {
+  display: block;
+  width: min(1250px, calc(100% - 96px));
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 29px;
+}
+
+.brand-video::after {
+  content: "";
+  position: absolute;
+  z-index: 6;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 100%;
+  border-radius: 29px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #fff 100%);
+  pointer-events: none;
+}

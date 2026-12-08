@@ -1,0 +1,151 @@
+.vision-button {
+  display: block;
+  width: 231px;
+  height: 42px;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 21px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(30, 30, 30, 0.1);
+  color: #696568;
+  cursor: pointer;
+  font-size: 14px;
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.vision-button:hover {
+  box-shadow: 0 6px 16px rgba(30, 30, 30, 0.15);
+  transform: translateY(-1px);
+}
+
+.vision-copy {
+  margin: 10px auto 0;
+  color: #6c6c6c;
+  font-size: 14px;
+  text-align: center;
+}
+
+.vision-section {
+  position: relative;
+  padding: 0 0 264px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.vision-figures {
+  position: relative;
+  width: min(1250px, 100vw);
+  height: 620px;
+  margin: 100px auto 0;
+  overflow-y: clip;
+}
+
+.vision-figures::after {
+  content: "";
+  position: absolute;
+  z-index: 6;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  height: 40px;
+  transform: translateX(-50%);
+  background: linear-gradient(#ebebeb, #fff);
+  pointer-events: none;
+}
+
+.vision-figure {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--fl);
+  width: var(--fw);
+  outline: none;
+}
+
+.vision-figure::after {
+  position: absolute;
+  z-index: 5;
+  top: 30px;
+  left: var(--cl, 100%);
+  width: 190px;
+  color: #575757;
+  content: "";
+  font-size: 16px;
+  line-height: 1.35;
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+  pointer-events: none;
+}
+
+.vision-figure:hover::after,
+.vision-figure:focus-within::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.vision-figure:hover .vision-person,
+.vision-figure:focus-within .vision-person {
+  transform: translateY(-35px);
+}
+
+.figure-one::after {
+  --cl: -95px;
+  content: "To eliminate middlemen and ensure fair value for producers";
+}
+
+.figure-two::after {
+  --cl: 135px;
+  content: "To bridge the information gap between rural farmers and the corporate market";
+}
+
+.figure-three::after {
+  --cl: -10px;
+  content: "To digitalize agriculture with smart tools to save time and reduce costs";
+}
+
+.figure-four::after {
+  --cl: -80px;
+  content: "Empower the agri-community with real-time, reliable, and actionable information";
+}
+
+.vision-person {
+  position: absolute;
+  z-index: 2;
+  top: var(--pt, 0);
+  left: 0;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  pointer-events: none;
+  transition: transform 0.35s ease;
+  transform-origin: center bottom;
+}
+
+.figure-one {
+  --fl: 110px;
+  --fw: 242px;
+  --pt: 10px;
+}
+
+.figure-two {
+  --fl: 400px;
+  --fw: 220px;
+  --pt: 30px;
+}
+
+.figure-three {
+  --fl: 636px;
+  --fw: 322.3px;
+  --pt: 17px;
+}
+
+.figure-four {
+  --fl: 966px;
+  --fw: 220px;
+  --pt: 30px;
+}
